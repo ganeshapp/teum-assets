@@ -8,7 +8,7 @@ The Android app reads [catalog.json](catalog.json) and downloads versioned ZIPs 
 
 ## Available packs
 
-The sentence library is expanding in packs of up to 25. Use **Teum 1.3 or newer** and tap **Your audio shelf → refresh** to see new packs as they finish. The APK does not need to change for each batch. This expansion covers sentence lessons only.
+The sentence library contains **5,314 lessons in 213 packs** of up to 25. Use **Teum 1.3 or newer** and tap **Your audio shelf → refresh** to load the full catalogue. This library covers sentence lessons only.
 
 - **First little conversations:** 25 guided lessons in Voice A, about 6.5 MB to download. Whole sentence, meaning, key words, phrase practice, sentence build-up, and recall. Recordings are 64 kbps AAC-LC, mono, 44.1 kHz in M4A containers.
 - **Speak any Korean:** optional Supertonic 3 int8 model, about 124 MB to download / 145 MB installed. Enables arbitrary words, pasted text, custom lessons, and Voice B entirely on the device. Prepared lesson packs work without it.
@@ -36,6 +36,10 @@ Requires **Teum 1.3 or newer**. Open **Your audio shelf → refresh** in the app
 
 ## Life in Korea
 
-Two original 30-minute pilot lessons are available in [the Life in Korea release](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v1): **A little Korean** and **Where we call home**. Requires Teum 1.4 or later. The [course catalogue](life-course.json) carries the timelines and sentence, vocabulary, and grammar references. The [30-lesson plan](life-course-plan.json) shows the full progression; lessons 3–30 are planned, not recorded yet.
+All **30 lessons are available — 15 hours of everyday Korean** — in [the Life in Korea release](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v1). Requires Teum 1.4 or later. Open **Life in Korea → refresh**; no new APK is needed for lessons 3–30.
+
+The [30-lesson plan](life-course-plan.json) builds from greetings, introductions, cafés, and directions to transport, food, friendships, routines, appointments, practical problems, and connected conversations. Every lesson includes two-voice conversations, cumulative recall, speaking pauses, brief pattern explanations, and practice taking both roles. The approved first two recordings are unchanged.
+
+Download lessons separately (about 5–8 MB each). The [course catalogue](life-course.json) carries exact timelines and searchable sentence, vocabulary, and grammar references with individual audio. [Publication status](life-course-status.json) confirms the full course is complete.
 
 Each independent ZIP contains `lesson.m4a`, `reference/*.m4a`, and `reference.json`. The app plays the compressed continuous track directly. Removing a download keeps the readable references and the listening bookmark. Catalogue entries include immutable URLs, sizes, exact extraction allowlists, and SHA-256 checksums. The existing workplace catalogue is unchanged.
