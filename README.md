@@ -32,3 +32,10 @@ Model: [Supertonic 3](https://huggingface.co/Supertone/supertonic-3), converted 
 
 Requires **Teum 1.3 or newer**. Open **Your audio shelf → refresh** in the app to see newly published packs. Download only the packs you want to keep offline.
 <!-- library-progress:end -->
+
+
+## Life in Korea
+
+Two original 30-minute pilot lessons are available in [the Life in Korea release](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v1): **A little Korean** and **Where we call home**. Requires Teum 1.4 or later. The [course catalogue](life-course.json) carries the timelines and sentence, vocabulary, and grammar references. The [30-lesson plan](life-course-plan.json) shows the full progression; lessons 3–30 are planned, not recorded yet.
+
+Each independent ZIP contains `lesson.m4a`, `reference/*.m4a`, and `reference.json`. The app plays the compressed continuous track directly. Removing a download keeps the readable references and the listening bookmark. Catalogue entries include immutable URLs, sizes, exact extraction allowlists, and SHA-256 checksums. The existing workplace catalogue is unchanged.
