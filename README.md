@@ -36,6 +36,18 @@ Requires **Teum 1.3 or newer**. Open **Your audio shelf → refresh** in the app
 
 ## Life in Korea
 
+### V3 · Everyday
+
+Teum 1.7 opens on [30 new half-hour lessons](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v3). Meet a neighbour, change trains, look for a flat, make weekend plans, describe a sore knee or deal with a delivery mix-up. Listen for a detail, say your part, then compare it with the recorded conversation.
+
+See the [lesson guide](life-v3-plan.json) and [publication status](life-v3-status.json). The [combined catalogue](life-course-v3.json) supports all 90 lessons. Each V3 lesson downloads separately, around 11–14 MB. All three listening modes use that single file. Individual reference clips are included, even for phrases from previous lessons.
+
+### V2 · Patterns
+
+The [building-block course](https://github.com/ganeshapp/teum-assets/releases/tag/life-building-blocks-v1) contains another 30 lessons based on reusable Korean sentence patterns. Teum 1.6 continues to read the [V2 catalogue](life-course-v2.json).
+
+### V1 · Original
+
 All **30 lessons are available — 15 hours of everyday Korean** — in [the Life in Korea release](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v1). Requires Teum 1.4 or later. Open **Life in Korea → refresh**; no new APK is needed for lessons 3–30.
 
 The [30-lesson plan](life-course-plan.json) builds from greetings, introductions, cafés, and directions to transport, food, friendships, routines, appointments, practical problems, and connected conversations. Every lesson includes two-voice conversations, cumulative recall, speaking pauses, brief pattern explanations, and practice taking both roles. The approved first two recordings are unchanged.
